@@ -1,0 +1,47 @@
+version: 1
+
+# Converted from Zenodo record 15315673 (https://zenodo.org/records/15315673).
+project:
+  id: isp-pezeshki-2025-segmentation-cancer-classification
+  title: "How Image Segmentation Affects Classification: Implications in a Cancer Diagnostic Model"
+  doi: 10.5281/zenodo.15315673
+  date: 2025-05-01
+  authors:
+  - name:
+      given: "Parmida S."
+      family: "Pezeshki"
+    affiliations:
+    - "School of Medicine, Tehran University of Medical Sciences, Tehran, Iran"
+    # roles: from the CRediT sheet
+  - name:
+      given: "M. A."
+      family: "Hussain"
+    affiliations:
+    - "Faculty of Engineering, University of Debrecen, Debrecen, Hungary"
+    # roles: from the CRediT sheet
+  - name:
+      given: "Andrew"
+      family: "Jeyabose"
+    affiliations:
+    - "Department of Neurology, School of Medicine, University of North Carolina at Chapel Hill, NC, USA."
+    # roles: from the CRediT sheet
+  keywords:
+  - "Histopathology Image"
+  - "Vision Transformer"
+  - "Segment Anything Model"
+  - "Deep Learning"
+  github: https://github.com/impact-scholars/pezeshki-2025-segmentation-cancer-classification
+  bibliography:
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/uHXbN522CpI?feature=shared
+  - file: "ISP2025-OncoDAM_Codes.zip"
+    title: Code
+  options:
+    youtube: https://youtu.be/uHXbN522CpI?feature=shared
+    oaktree-sapling:
+      version: v0.4.0-dev.12
+      edition: isp-micropublication-2024
