@@ -1,35 +1,35 @@
 version: 1
 
-# Converted from Zenodo record 15315673 (https://zenodo.org/records/15315673).
+# Converted from Zenodo record 15315673 (https://zenodo.org/records/15315673): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
   id: isp-pezeshki-2025-segmentation-cancer-classification
   title: "How Image Segmentation Affects Classification: Implications in a Cancer Diagnostic Model"
   doi: 10.5281/zenodo.15315673
   date: 2025-05-01
   authors:
-  - name:
-      given: "Parmida S."
-      family: "Pezeshki"
+  - name: Parmida Sadat Pezeshki
+    orcid: 0000-0003-2817-4734
     affiliations:
-    - "School of Medicine, Tehran University of Medical Sciences, Tehran, Iran"
-    # roles: from the CRediT sheet
-  - name:
-      given: "M. A."
-      family: "Hussain"
+    - School of Medicine, Tehran University of Medical Sciences, Tehran, Iran
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Muhammad Aqib Hussain
+    orcid: 0009-0001-5056-9196
     affiliations:
-    - "Faculty of Engineering, University of Debrecen, Debrecen, Hungary"
-    # roles: from the CRediT sheet
-  - name:
-      given: "Andrew"
-      family: "Jeyabose"
+    - Faculty of Engineering, University of Debrecen, Debrecen, Hungary
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Visualization, Writing - review & editing]
+  - name: Andrew Jeyabose
+    orcid: 0000-0003-3592-6543
+    email: andrewj.research@gmail.com
+    corresponding: true
     affiliations:
-    - "Department of Neurology, School of Medicine, University of North Carolina at Chapel Hill, NC, USA."
-    # roles: from the CRediT sheet
+    - Department of Neurology, School of Medicine, University of North Carolina at Chapel Hill, NC, USA.
+    roles: [Conceptualization, Methodology, Project administration, Supervision, Validation, Writing - review & editing]
   keywords:
-  - "Histopathology Image"
-  - "Vision Transformer"
-  - "Segment Anything Model"
-  - "Deep Learning"
+  - segment anything model
+  - vision transformer
+  - histopathology image
+  - deep learning
   github: https://github.com/impact-scholars/pezeshki-2025-segmentation-cancer-classification
   bibliography:
   - bib.bib
