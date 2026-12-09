@@ -12,6 +12,10 @@ acknowledgements: |
   We would like to acknowledge the Impact Scholars Program for their support and contribution to this research. Their resources and guidance have been invaluable in advancing our study. The codes of this project are available at: “<https://github.com/parmida-pzshk/ISP_OncoDAM>”.
 ---
 
+:::{important} Reconstructed paper
+This is a reconstruction of a paper originally published on Zenodo. It was converted to this platform without the authors' direct input, and its layout differs from the original. The version of record is at <https://zenodo.org/records/15315673>.
+:::
+
 # Context and Background
 
 The application of computer vision in medical fields has been instrumental in addressing complex real-world problems [@esteva2021]. One of the most challenging areas where computer vision can make a substantial impact is histopathology, where tissue samples are examined microscopically to diagnose diseases such as cancer [@chang2024; @jiang2020].
