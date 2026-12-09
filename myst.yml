@@ -1,33 +1,46 @@
 version: 1
 
-# Your paper's metadata. Fill in the form below; do not add `extends:`.
-# https://scholar.nexus/oaktree-sapling/start/paper
+# Converted from Zenodo record 15315673 (https://zenodo.org/records/15315673): manuscript PDF,
+# public summary, CRediT sheet, figure and code.
 project:
-  # An id unique in the journal.
-  # https://scholar.nexus/oaktree-sapling/reference/files#id-pattern
-  id: CHANGE-ME-template-placeholder
-  title: CHANGE-ME (your paper title)
+  id: isp-pezeshki-2025-segmentation-cancer-classification
+  title: "How Image Segmentation Affects Classification: Implications in a Cancer Diagnostic Model"
+  doi: 10.5281/zenodo.15315673
+  date: 2025-05-01
+  authors:
+  - name: Parmida Sadat Pezeshki
+    orcid: 0000-0003-2817-4734
+    affiliations:
+    - School of Medicine, Tehran University of Medical Sciences, Tehran, Iran
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Software, Visualization, Writing - original draft, Writing - review & editing]
+  - name: Muhammad Aqib Hussain
+    orcid: 0009-0001-5056-9196
+    affiliations:
+    - Faculty of Engineering, University of Debrecen, Debrecen, Hungary
+    roles: [Conceptualization, Data curation, Formal analysis, Investigation, Methodology, Visualization, Writing - review & editing]
+  - name: Andrew Jeyabose
+    orcid: 0000-0003-3592-6543
+    email: andrewj.research@gmail.com
+    corresponding: true
+    affiliations:
+    - Department of Neurology, School of Medicine, University of North Carolina at Chapel Hill, NC, USA.
+    roles: [Conceptualization, Methodology, Project administration, Supervision, Validation, Writing - review & editing]
+  keywords:
+  - segment anything model
+  - vision transformer
+  - histopathology image
+  - deep learning
   github: https://github.com/impact-scholars/pezeshki-2025-segmentation-cancer-classification
-  # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
-  # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
-  #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
-  #     corresponding: true
-  #     roles:
-  #       - conceptualization
-  #       - writing - original draft
-  # keywords:
-  #   - keyword one
-  #   - keyword two
-  # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
-    - bib.bib
+  - bib.bib
+  toc:
+  - file: index.md
+  downloads:
+  - title: Seminar Presentation
+    url: https://youtu.be/uHXbN522CpI?feature=shared
+  - file: "ISP2025-OncoDAM_Codes.zip"
+    title: Code
   options:
-    # Written by `oak bootstrap`: the edition this paper belongs to.
+    youtube: https://youtu.be/uHXbN522CpI?feature=shared
     oaktree-sapling:
       edition: isp-micropublication-2024
